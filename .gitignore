@@ -44,3 +44,8 @@ id_ed25519
 
 # Generated trading state
 momentum-buy-history.json
+
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.pyc
